@@ -99,6 +99,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [Effects Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/effects.md) - How `needs`, `fails`, `provide`, services, and layers make side effects explicit and tests deterministic.
 - [Ownership Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/ownership.md) - Blood's lifetime-free ownership model, borrowing modes, linear types, views, and cloning rules.
 - [Packages Guide](https://github.com/anomalyco/blood/blob/dev/docs/guide/packages.md) - How manifests, workspaces, dependencies, capabilities, and the first-party package inventory fit together.
+- [Bloodhound](https://github.com/dylang/bloodhound) - Syntax highlighting and investigative tooling for Blood files on Github. Written in Blood.
 
 ## Compiler & Toolchain
 
@@ -206,7 +207,7 @@ A claim shows who maintains the project. It is not a review of the code, and an 
 
 HOL runs [Blood Scanner](https://github.com/hashgraph-online/blood-scanner) nightly on the GitHub projects in this list. It reads the source without running the project.
 
-**Reading a report.** In the [HOL Blood registry](#registry--catalog-data), select **Scanned**, choose a project from this list and follow its score to the full report. Check the commit against the version you plan to use. Read the findings and what the code can reach, then compare earlier scans to see what changed.
+**Reading a report.** Search for `pkg/csv` in the [HOL Blood registry](#registry--catalog-data) and follow its score to the full report. Check the commit against the version you plan to use. Read the findings and what the code can reach, then compare earlier scans to see what changed.
 
 The score from 0 to 100 describes one scan. Even a perfect score cannot establish that a project is safe. The star rating comes from reader reviews and does not affect the scan.
 
